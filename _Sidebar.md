@@ -1,1 +1,0 @@
-[test](https://github.com/Netflix/Hystrix/wiki#what)
