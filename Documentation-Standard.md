@@ -23,8 +23,8 @@
   + 디렉토리 이름은 **영문 소문자**로 작성한다.
   + 두 단어 이상 조합시 **대쉬(-)**를 사용한다.
   + 디렉토리 안의 **파일 구조**는 아래를 기본으로 한다.
-    + :file_folder:sources (소스 코드 포함시 작성)
-    + :file_folder:images (문서에 필요한 이미지를 별도 업로드해야하는 경우 작성)
+    + :file_folder: sources (소스 코드 포함시 작성)
+    + :file_folder: images (문서에 필요한 이미지를 별도 업로드해야하는 경우 작성)
     + :spiral_notepad: README.md (문서)
 
 + 각 주제별 브랜치를 생성해 작성하고 완료 시 `PR & Merge` 한다.
@@ -33,7 +33,6 @@
 
   1. 문서에 대한 이슈 생성
      + `Assignees : 작성자 / Labels : documentation / Projects : winder`
-
   2. 브랜치 생성
      + 브랜치명은 문서 디렉토리명과 같게 한다.
   3. 작성 완료 시  `PR, review, merge` 한다.
