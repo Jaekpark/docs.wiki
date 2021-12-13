@@ -1,7 +1,3 @@
-# Documentation Standard
-
-
-
 ### 기본 원칙
 
 + 모든 문서는 **[Winder Github Organization](https://github.com/lap-winder/docs)** 상에서 관리한다.
