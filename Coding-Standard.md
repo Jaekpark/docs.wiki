@@ -1,1 +1,1 @@
-in progress
+## 0.기본원칙
