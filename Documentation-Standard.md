@@ -8,7 +8,7 @@
 
 + 모든 문서는<img src="https://img.shields.io/badge/Markdown-#000000.svg?&logo=Markdown&logoColor=white">문법으로 작성한다.
 
-+  **[lap-winder/docs](https://github.com/lap-winder/docs) **레포지토리에 작성 주제별 디렉토리를 생성해 작성한다.
++  **[lap-winder/docs](https://github.com/lap-winder/docs)** 레포지토리에 작성 주제별 디렉토리를 생성해 작성한다.
 
   + 작성하고자 하는 내용을 포함하는 최상위 폴더를 작성하고 카테고리로 활용한다.
     + `aws`
