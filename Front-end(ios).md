@@ -5,7 +5,7 @@
 > Winder는 'Wine Finder' 라는 단어의 의미로 유저가 원하는, 유저가 알고 싶은 와인을 찾아주고 와인 정보를 제공하는 서비스입니다. 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/-42Seoul-000000?logo=42&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
+  <img src="https://img.shields.io/badge/-42Seoul-000000?logo=42&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
 <img src="https://img.shields.io/badge/-Swift_5-F05138?logo=swift&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
 <img src="https://img.shields.io/badge/-Xcode-147EFB?logo=Xcode&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
 <img src="https://img.shields.io/badge/-Postman-FF6C37?logo=Postman&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
