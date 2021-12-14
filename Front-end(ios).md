@@ -1,6 +1,6 @@
 <p align='center'><img src="https://github.com/LAP-WINDER/LAP-WINDER-iOS/blob/main/Resources/Winder_iOS_UI:UX.png" style="zoom:50%;" /></p>
 
-# 🍷 Winder iOS
+## 0. Winder iOS
 
 > Winder는 'Wine Finder' 라는 단어의 의미로 유저가 원하는, 유저가 알고 싶은 와인을 찾아주고 와인 정보를 제공하는 서비스입니다. 
 
@@ -14,17 +14,17 @@
 <img src="https://img.shields.io/badge/-Naver_API-03C75A?logo=Naver&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
 </p>
 
-## 📺 Demo Video
+## 1. Demo Video
 
 > [Winder 어플리케이션 시연 영상](https://www.youtube.com/watch?v=aDEy8XW_1tc)
 
-## 🏛 Architecture
+## 2. Architecture
 
 > iOS 어플리케이션의 구현 구조를 소개합니다.
 
 <p align='center'><img src="https://github.com/LAP-WINDER/LAP-WINDER-iOS/blob/main/Resources/winder_iOS_architecture.png" /></p>
 
-## 🗃 Folders
+## 3. Folders
 
 ```
 🛠 iOS
@@ -45,7 +45,7 @@
 └── 📁Utils
 ```
 
-## 📲 Preview & 🔑 Feature
+## 4. Preview & 🔑 Feature
 
 > Winder 어플리케이션의 페이지와 기능을 소개합니다.
 
@@ -114,7 +114,7 @@
 - 프로필, 로그인 및 회원가입 UI/UX 는 서비스가 필요한 유저 정보가 무엇이 있는지 먼저 팀원들과 논의하고, 도출된 결과에 따라 필요한 항목을 구체화 하였습니다.
 - 자체적인 로그인 시스템을 백엔드 팀원과 함께 구축하였고, 이에 더해 사용자가 간편하게 로그인 하여 서비스를 이용할 수 있도록 카카오와 네이버의 로그인 API를 적용하였습니다.
 
-## 📟 Call Flow
+## 5. 📟 Call Flow
 
 <br>
 

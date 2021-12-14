@@ -1,6 +1,6 @@
 <p align='center'><img src="https://github.com/LAP-WINDER/LAP-WINDER-ML/blob/main/Resources/winder_logo.png" style="zoom:50%;" /></p>
 
-# 🍷 Winder ML Service
+## 0. Winder ML Service
 
 > Winder는 'Wine Finder' 라는 단어의 의미로 유저가 원하는, 유저가 알고 싶은 와인을 찾아주고 와인 정보를 제공하는 서비스입니다.
 
@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/-Open_CV-5C3EE8?logo=OpenCV&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
 </p>
 
-## 🏛 Architecture
+## 1. Architecture
 
 > iOS 어플리케이션의 구현 구조를 소개합니다.
 
@@ -53,7 +53,7 @@
 - 해당 텍스트는 엘라스틱서치 검색엔진을 통하여 데이터 베이스와 매칭합니다.
 - 해당 결과에 따라 와인 데이터 베이스를 Rest API 로 서비스에 전달합니다.
 
-## 🛠 Issue Handling
+## 3. Issue Handling
 
 > 와인 라벨 인식에 대한 머신러닝 서비스를 만들면서 발생한 이슈에 대한 처리 내용을 담았습니다.
 
