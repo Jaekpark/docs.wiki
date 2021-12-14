@@ -1,1 +1,1 @@
-<img align=middle src="https://img.shields.io/badge/Jaekpark-black?style=flat&logo=Github&logoColor=white">
+<img align="middle" src="https://img.shields.io/badge/Jaekpark-black?style=flat&logo=Github&logoColor=white">
