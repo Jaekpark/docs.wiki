@@ -1,12 +1,12 @@
 ## 0. 기본 원칙
 
-+ 모든 문서는 **[Winder Github Organization](https://github.com/lap-winder/docs)** 상에서 관리한다.
++ 모든 문서는 **[Winder Github](https://github.com/lap-winder/docs)** 에서 관리한다.
 
 + 모든 문서는 레포지토리와 위키 두곳에 모두 유지한다.
 
 + 모든 문서의 인덱스는 docs 레포지토리의 `README.md`와 위키의 `HOME`에서 관리한다.
 
-+ 모든 문서는<img src="https://img.shields.io/badge/Markdown-#000000.svg?&logo=Markdown&logoColor=white">문법으로 작성한다.
++ 모든 문서는 <img src="https://img.shields.io/badge/Markdown-black?style=flat&logo=Markdown&logoColor=white"> 문법으로 작성한다.
 
 +  **[lap-winder/docs](https://github.com/lap-winder/docs)** 레포지토리에 작성 주제별 디렉토리를 생성해 작성한다.
 
