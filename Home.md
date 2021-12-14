@@ -11,6 +11,7 @@ to do
 
 + [문서 표준(Documentation Conventions)](Documentation-Conventions)
 + [코딩 표준(Coding Conventions)](Coding-Conventions)
++ [코드리뷰 표준(Code Review Conventions)](Conventions/Code-Review-Conventions.md)
 + [개발 표준(Development Conventions)](Development-Conventions)
 + [IOS (Front-end)](IOS))
 + [머신 러닝(Machine Learning)](Machine-Learning)
