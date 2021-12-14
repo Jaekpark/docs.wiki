@@ -9,8 +9,8 @@ to do
 
 ## 와인더 프로젝트 문서
 
-+ [문서 표준(Documentation Standard)](Documentation-Standard)
-+ [코딩 표준(Coding Standard)](Coding-Standard)
-+ [개발 표준(Development Standard)](Development-Standard)
-+ [IOS (Front-end)](Front-end\(ios\))
++ [문서 표준(Documentation Standard)](Documentation-Conventions)
++ [코딩 표준(Coding Standard)](Coding-Conventions)
++ [개발 표준(Development Standard)](Development-Conventions)
++ [IOS (Front-end)](IOS.md))
 + [머신 러닝(Machine Learning)](Machine-Learning)
