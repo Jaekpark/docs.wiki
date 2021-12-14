@@ -12,5 +12,5 @@ to do
 + [문서 표준(Documentation Standard)](Documentation-Standard)
 + [코딩 표준(Coding Standard)](Coding-Standard)
 + [개발 표준(Development Standard)](Development-Standard)
-+ [ios (Front-end)](Front-end\(ios\))
++ [IOS (Front-end)](Front-end\(ios\))
 + [머신 러닝(Machine Learning)](Machine-Learning)
