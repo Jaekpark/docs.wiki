@@ -6,12 +6,12 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/-42Seoul-000000?logo=42&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
-<img src="https://img.shields.io/badge/-Swift_5-F05138?logo=swift&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
-<img src="https://img.shields.io/badge/-Xcode-147EFB?logo=Xcode&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
-<img src="https://img.shields.io/badge/-Postman-FF6C37?logo=Postman&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
-<img src="https://img.shields.io/badge/-Amazon_AWS-232F3E?logo=AmazonAWS&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
-<img src="https://img.shields.io/badge/-Kakao_API-FFCD00?logo=Kakao&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
-<img src="https://img.shields.io/badge/-Naver_API-03C75A?logo=Naver&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp
+<img src="https://img.shields.io/badge/-Swift_5-F05138?logo=swift&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
+<img src="https://img.shields.io/badge/-Xcode-147EFB?logo=Xcode&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
+<img src="https://img.shields.io/badge/-Postman-FF6C37?logo=Postman&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
+<img src="https://img.shields.io/badge/-Amazon_AWS-232F3E?logo=AmazonAWS&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
+<img src="https://img.shields.io/badge/-Kakao_API-FFCD00?logo=Kakao&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
+<img src="https://img.shields.io/badge/-Naver_API-03C75A?logo=Naver&logoColor=white&style=flat&logoWidth=20"/></a>&nbsp;
 </p>
 
 ## 1. Demo Video
