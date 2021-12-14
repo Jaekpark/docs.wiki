@@ -14,4 +14,3 @@ to do
 + [개발 표준(Development Conventions)](Development-Conventions)
 + [IOS (Front-end)](IOS))
 + [머신 러닝(Machine Learning)](Machine-Learning)
->>>>>>> 1bd082a3bbc3c9d9d58b07cdd80f549e8b620dd6
