@@ -1,4 +1,5 @@
 [원문: https://github.com/airbnb/javascript](https://github.com/airbnb/javascript)
+
 [원문 번역문: https://github.com/parksb/javascript-style-guide](https://github.com/parksb/javascript-style-guide)
 # 기본 원칙
 > 본 프로젝트는 Airbnb/javascript Style Guideline을 준수합니다.
