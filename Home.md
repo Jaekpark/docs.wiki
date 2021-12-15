@@ -15,13 +15,15 @@
 <img alt="member" src="https://dm2305files.storage.live.com/y4m7PkDkCTTyTAxx8MoPWpzsIWmw5_4nskKJevdnnLYJ0fI0ltrKBfFEYyJpqfsZkP27WXrSARVkUIo1QBeRTjKNHAfcXB0-4u5p2rqZOp1B8hTaw52CgKIt5XIrI4lJ2MWp_D6PurIfkouY3AB9rgtv4lTi9jst2SjYHAg4atn8ebTErIgEMsg51sCWvrH76fO?width=1280&height=409&cropmode=none"/>
 
 + [Dongklee](https://github.com/dongklee42)
- 	<img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/Swift-F05138.svg?style=flat&logo=Swift&logoColor=white"/>
-	<img alt="python" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
-	<img alt="tensorflow" src="https://img.shields.io/badge/Tensorflow-FF6F00.svg?style=flat&logo=Tensorflow&logoColor=white"/>
+ 	
+	 <img alt="aws" src="https://img.shields.io/badge/Seoul-Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/Code-Swift-F05138.svg?style=flat&logo=Swift&logoColor=white"/>
+	<img alt="python" src="https://img.shields.io/badge/Code-Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
+	<img alt="tensorflow" src="https://img.shields.io/badge/-Tensorflow-FF6F00.svg?style=flat&logo=Tensorflow&logoColor=white"/>
 	<img alt="jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?style=flat&logo=Jupyter&logoColor=white"/>
 
-+ [Jaekpark](https://github.com/Jaekpark) <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
++ [Jaekpark](https://github.com/Jaekpark)
+
    <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
    <img alt="aws" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
    <img alt="node" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
@@ -29,7 +31,8 @@
 	<img alt="javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=white"/>
 	<img alt="Mariadb" src="https://img.shields.io/badge/MariaDB-003545.svg?style=flat&logo=MariaDB&logoColor=white"/>
 
-+ [Nlee](https://github.com/lnk0302) <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
++ [Nlee](https://github.com/lnk0302)
+
    <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
    <img alt="swift" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
    <img alt="swift" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
