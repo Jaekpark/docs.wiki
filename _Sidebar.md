@@ -5,5 +5,5 @@
 * [Development Conventions](https://github.com/lap-winder/docs/wiki/Development-Conventions)
 * [Documentation Conventions](https://github.com/lap-winder/docs/wiki/Documentation-Conventions)
 ## Front-end
-* [IOS](https://github.com/lap-winder/docs/wiki/Front-end(ios))
+* [IOS](https://github.com/lap-winder/docs/wiki/IOS)
 ### [Machine Learning](https://github.com/lap-winder/docs/wiki/Machine-Learning)
