@@ -1,4 +1,23 @@
-## 0. Winder Project
+## 0. Index
+
+- [0. Index](#0-index)
+- [1. Winder Project](#1-winder-project)
+- [2. Team members](#2-team-members)
+- [3. Project Overview](#3-project-overview)
+- [와인더 프로젝트 문서](#와인더-프로젝트-문서)
+   
+   + [문서 표준(Documentation Conventions)](Documentation-Conventions)
+   + [코딩 표준(Coding Conventions)](Coding-Conventions)
+   + [코드리뷰 표준(Code Review Conventions)](Code-Review-Conventions)
+   + [개발 표준(Development Conventions)](Development-Conventions)
+
+
+5. Front-end
+   
+	+ [IOS (Front-end)](IOS))
+
+6. [Machine Learning](Machine-Learning)
+## 1. Winder Project
 
 <img alt="logo" src="https://dm2305files.storage.live.com/y4mUUct5sectO-MhuT7bMBiC-HfhH2VbrtBqAjkEEpnnBcTvaI6OvQ_MLP3l5UvtQq7GDSUURZrQH4XLVPdk4aE8s_n5TWV0ii0zd_v-5bnkLsP01k1crVysRp14zMPsH62C72I7RWOs8Mj-8-iw_R8Sh1nFL0JgKuyCWa3vA5S6TxVVb3m-v0OAx1nwqfxYj206CEC5xGqCL4kTrPBiAnohA/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C1.png?psid=1&width=1920&height=403">
 
@@ -10,52 +29,31 @@
 
 이런 부분들은 소비자들에게 큰 진입장벽이 될 수 있으므로, 와인을 선택하는데 도움이 될 수 있는 다양한 기본 정보를 제공하고, 콘텐츠 기반(Content-base) 서비스에서 벗어나 사용자 중심(User-Base)으로 다양한 서비스를 제공 할 수 있는 플랫폼을 개발하고자 합니다.
 
-## 1. Team members
+## 2. Team members
 
 <img alt="member" src="https://dm2305files.storage.live.com/y4m7PkDkCTTyTAxx8MoPWpzsIWmw5_4nskKJevdnnLYJ0fI0ltrKBfFEYyJpqfsZkP27WXrSARVkUIo1QBeRTjKNHAfcXB0-4u5p2rqZOp1B8hTaw52CgKIt5XIrI4lJ2MWp_D6PurIfkouY3AB9rgtv4lTi9jst2SjYHAg4atn8ebTErIgEMsg51sCWvrH76fO?width=1280&height=409&cropmode=none"/>
 
-+ [Dongklee](https://github.com/dongklee42)
- 	
-	 <img alt="aws" src="https://img.shields.io/badge/Seoul-Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/Code-Swift-F05138.svg?style=flat&logo=Swift&logoColor=white"/>
-	<img alt="python" src="https://img.shields.io/badge/Code-Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
-	<img alt="tensorflow" src="https://img.shields.io/badge/-Tensorflow-FF6F00.svg?style=flat&logo=Tensorflow&logoColor=white"/>
-	<img alt="jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?style=flat&logo=Jupyter&logoColor=white"/>
+## 3. Project Overview
 
-+ [Jaekpark](https://github.com/Jaekpark)
+1. 데이터 확보
 
-   <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
-   <img alt="aws" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
-   <img alt="node" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
-	<img alt="python" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
-	<img alt="javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=white"/>
-	<img alt="Mariadb" src="https://img.shields.io/badge/MariaDB-003545.svg?style=flat&logo=MariaDB&logoColor=white"/>
+	와인더 프로젝트의 1차 목표는 머신 러닝을 활용한 와인 이미지 분석 와인 검색, 정보 제공, 와인과 관련 컨텐츠를 모바일 어플리케이션으로 제공하는 것입니다.
 
-+ [Nlee](https://github.com/lnk0302)
+	기능 구현을 위해 와인 관련 컨텐츠(뉴스, 블로그 등)를 DB에 수집하고, 와인 데이터는 웹 스크랩을 통해 와인 스타일, 포도 품종 등 와인 카테고리 정보들을 국내 판매량, 인지도 등을 고려해 1차 선정한 47곳의 와이너리를 대상으로 해당 와이너리들에서 생산되는 3180종의 데이터와 해당 와인을 구성하고 있는 6만여건의 빈티지별 텍스트 및 이미지 데이터를 수집했습니다.
 
-   <img alt="aws" src="https://img.shields.io/badge/Cadet-232F3E.svg?style=flat&logo=42&logoColor=white"/>
-   <img alt="swift" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
-   <img alt="swift" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/MariaDB-003545.svg?style=flat&logo=MariaDB&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/Elasticsearch-005571.svg?style=flat&logo=Elasticsearch&logoColor=white"/>
-	<img alt="swift" src="https://img.shields.io/badge/Redis-DC382D.svg?style=flat&logo=Redis&logoColor=white"/>
+2. 데이터 전처리
 
-## 2. Infrastructure
+	 수집한 데이터들은 텍스트와 이미지 타입으로 분류하고 각각을 처리하는 서버를 구성했습니다. 텍스트 데이터는 서비스 요구사항을 토대로 모델링 된 DB에 적합하게 데이터 처리 과정을 거쳐 저장하고, 이미지는 AWS S3에 수집한 뒤,  클라이언트 환경, 머신 러닝 학습 등 필요한 경우에 따라 리사이징 등의 이미지 처리를 할 수 있는 서버를 구성했습니다. 
 
-<img src="https://dm2305files.storage.live.com/y4mrSiGDLtL-cWdaO7uiSB_bnDcJ2bk10xvclv2lclVhRi7ngaiEtRLKJn0rlpx-JKCIHluqo_Rx8dnLOFXOnuTXiLfLgRI1CVOnRDGM4crI3-zufbyqRvkVhoMcj9pA-bMmqlXChZPuGaxEnwCsaaw7OzfkVsRX2f9WCJWp4PPD1dZzLPXVIvEJRRJWqDDPJzN?width=1026&height=533&cropmode=none"/>
+3. 데이터 제공
 
-## 3. CI/CD
+	IOS 모바일 어플리케이션 **와인더**(v1.0.0)의 모든 기능은 Rest API로 클라이언트와 서버가 통신하도록 작성하고, 이미지 검색 기능의 경우에는 머신 러닝 학습을 통해 구현된 모델을 활용하는 서버와 이미지 처리 서버를 활용해 매칭되는 와인의 정보를 제공할 수 있도록 환경을 구성했습니다.
 
-<img src="https://dm2305files.storage.live.com/y4maAXe4HtX7Y6l2DIUEMw2aXNTFfUWC_7FPFy2nS6Wh1re25FrMwSfhJ_yBtvVa9gB4j5dbTWQ0URmR1kxdCLInKtEQw3PKxydWJ43oH7qKuFaOxmi3LXzYq0u3G7L89_yh19j8j8HHc7P-IWEUSyKymEv3hiME8k_CmHoJKCS7PBalYR6uiF20Y-ouhTEK3ao?width=1244&height=571&cropmode=none"/>
-
-## 와인더 프로젝트 요구사항
 
 
 ## 와인더 프로젝트 문서
 
-+ [문서 표준(Documentation Conventions)](Documentation-Conventions)
++ [문서 표준(Documentation Conventions)][문서 표준(Documentation Conventions)]
 + [코딩 표준(Coding Conventions)](Coding-Conventions)
 + [코드리뷰 표준(Code Review Conventions)](Code-Review-Conventions)
 + [개발 표준(Development Conventions)](Development-Conventions)
