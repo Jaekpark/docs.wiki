@@ -2,6 +2,8 @@
 
 <img alt="logo" src="https://dm2305files.storage.live.com/y4mUUct5sectO-MhuT7bMBiC-HfhH2VbrtBqAjkEEpnnBcTvaI6OvQ_MLP3l5UvtQq7GDSUURZrQH4XLVPdk4aE8s_n5TWV0ii0zd_v-5bnkLsP01k1crVysRp14zMPsH62C72I7RWOs8Mj-8-iw_R8Sh1nFL0JgKuyCWa3vA5S6TxVVb3m-v0OAx1nwqfxYj206CEC5xGqCL4kTrPBiAnohA/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C1.png?psid=1&width=1920&height=403">
 
+<img alt="IOS" src="https://img.shields.io/badge/-IOS-000000.svg?style=for-the-badge&&logo=Apple&logoColor=white" />
+
 > 와인더는 사용자 중심 와인 정보제공 IOS 모바일 어플리케이션 서비스입니다.
 
  최근 국내 주류 소비시장에서 와인에 대한 관심도가 높아지고 있고,  [와인 소비량이 큰 폭으로 증가](http://it.chosun.com/site/data/html_dir/2021/03/06/2021030600036.html)하고 있습니다. 
@@ -16,7 +18,11 @@
 
 ## 2. Infrastructure
 
+<img src="https://dm2305files.storage.live.com/y4mrSiGDLtL-cWdaO7uiSB_bnDcJ2bk10xvclv2lclVhRi7ngaiEtRLKJn0rlpx-JKCIHluqo_Rx8dnLOFXOnuTXiLfLgRI1CVOnRDGM4crI3-zufbyqRvkVhoMcj9pA-bMmqlXChZPuGaxEnwCsaaw7OzfkVsRX2f9WCJWp4PPD1dZzLPXVIvEJRRJWqDDPJzN?width=1026&height=533&cropmode=none"/>
 
+## 3. CI/CD
+
+<img src="https://dm2305files.storage.live.com/y4maAXe4HtX7Y6l2DIUEMw2aXNTFfUWC_7FPFy2nS6Wh1re25FrMwSfhJ_yBtvVa9gB4j5dbTWQ0URmR1kxdCLInKtEQw3PKxydWJ43oH7qKuFaOxmi3LXzYq0u3G7L89_yh19j8j8HHc7P-IWEUSyKymEv3hiME8k_CmHoJKCS7PBalYR6uiF20Y-ouhTEK3ao?width=1244&height=571&cropmode=none"/>
 
 ## 와인더 프로젝트 요구사항
 
