@@ -1,5 +1,3 @@
-## 0. Index
-
 1. [Winder Project](Winder-project)
 
 2. Conventions
