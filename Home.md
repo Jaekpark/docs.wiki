@@ -1,11 +1,13 @@
 ## 0. Index
 
-- [0. Index](#0-index)
-- [1. Winder Project](#1-winder-project)
-- [2. Team members](#2-team-members)
-- [3. Project Overview](#3-project-overview)
-- [와인더 프로젝트 문서](#와인더-프로젝트-문서)
-   
+1. [Winder Project](#1-winder-project)
+
+2. [Team members](#2-team-members)
+
+3. [Project Overview](#3-project-overview)
+
+4. [Conventions](#와인더-프로젝트-문서)
+
    + [문서 표준(Documentation Conventions)](Documentation-Conventions)
    + [코딩 표준(Coding Conventions)](Coding-Conventions)
    + [코드리뷰 표준(Code Review Conventions)](Code-Review-Conventions)
@@ -50,12 +52,3 @@
 	IOS 모바일 어플리케이션 **와인더**(v1.0.0)의 모든 기능은 Rest API로 클라이언트와 서버가 통신하도록 작성하고, 이미지 검색 기능의 경우에는 머신 러닝 학습을 통해 구현된 모델을 활용하는 서버와 이미지 처리 서버를 활용해 매칭되는 와인의 정보를 제공할 수 있도록 환경을 구성했습니다.
 
 
-
-## 와인더 프로젝트 문서
-
-+ [문서 표준(Documentation Conventions)][문서 표준(Documentation Conventions)]
-+ [코딩 표준(Coding Conventions)](Coding-Conventions)
-+ [코드리뷰 표준(Code Review Conventions)](Code-Review-Conventions)
-+ [개발 표준(Development Conventions)](Development-Conventions)
-+ [IOS (Front-end)](IOS))
-+ [머신 러닝(Machine Learning)](Machine-Learning)
