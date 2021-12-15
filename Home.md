@@ -2,8 +2,6 @@
 
 <img alt="logo" src="https://dm2305files.storage.live.com/y4mUUct5sectO-MhuT7bMBiC-HfhH2VbrtBqAjkEEpnnBcTvaI6OvQ_MLP3l5UvtQq7GDSUURZrQH4XLVPdk4aE8s_n5TWV0ii0zd_v-5bnkLsP01k1crVysRp14zMPsH62C72I7RWOs8Mj-8-iw_R8Sh1nFL0JgKuyCWa3vA5S6TxVVb3m-v0OAx1nwqfxYj206CEC5xGqCL4kTrPBiAnohA/%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C1.png?psid=1&width=1920&height=403">
 
-<img alt="IOS" src="https://img.shields.io/badge/-IOS-000000.svg?style=for-the-badge&&logo=Apple&logoColor=white" />
-
 > 와인더는 사용자 중심 와인 정보제공 IOS 모바일 어플리케이션 서비스입니다.
 
  최근 국내 주류 소비시장에서 와인에 대한 관심도가 높아지고 있고,  [와인 소비량이 큰 폭으로 증가](http://it.chosun.com/site/data/html_dir/2021/03/06/2021030600036.html)하고 있습니다. 
@@ -15,6 +13,31 @@
 ## 1. Team members
 
 <img alt="member" src="https://dm2305files.storage.live.com/y4m7PkDkCTTyTAxx8MoPWpzsIWmw5_4nskKJevdnnLYJ0fI0ltrKBfFEYyJpqfsZkP27WXrSARVkUIo1QBeRTjKNHAfcXB0-4u5p2rqZOp1B8hTaw52CgKIt5XIrI4lJ2MWp_D6PurIfkouY3AB9rgtv4lTi9jst2SjYHAg4atn8ebTErIgEMsg51sCWvrH76fO?width=1280&height=409&cropmode=none"/>
+
++ [Dongklee](https://github.com/dongklee42)
+
+	<img alt="swift" src="https://img.shields.io/badge/Swift-F05138.svg?style=flat&logo=Swift&logoColor=white"/>
+	<img alt="python" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
+	<img alt="tensorflow" src="https://img.shields.io/badge/Tensorflow-FF6F00.svg?style=flat&logo=Tensorflow&logoColor=white"/>
+	<img alt="jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?style=flat&logo=Jupyter&logoColor=white"/>
+
++ [Jaekpark](https://github.com/Jaekpark)
+  
+   <img alt="aws" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
+   <img alt="node" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
+	<img alt="python" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
+	<img alt="javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=white"/>
+	<img alt="Mariadb" src="https://img.shields.io/badge/MariaDB-003545.svg?style=flat&logo=MariaDB&logoColor=white"/>
+
++ [Nlee](https://github.com/lnk0302)
+  
+   <img alt="swift" src="https://img.shields.io/badge/AWS-232F3E.svg?style=flat&logo=Amazon AWS&logoColor=white"/>
+   <img alt="swift" src="https://img.shields.io/badge/Node.js-339933.svg?style=flat&logo=Node.js&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/Python-3776AB.svg?style=flat&logo=Python&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/MariaDB-003545.svg?style=flat&logo=MariaDB&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/Elasticsearch-005571.svg?style=flat&logo=Elasticsearch&logoColor=white"/>
+	<img alt="swift" src="https://img.shields.io/badge/Redis-DC382D.svg?style=flat&logo=Redis&logoColor=white"/>
 
 ## 2. Infrastructure
 
