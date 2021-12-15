@@ -6,7 +6,7 @@
 
 3. [Project Overview](#3-project-overview)
 
-4. [Conventions](#와인더-프로젝트-문서)
+4. Conventions
 
    + [문서 표준(Documentation Conventions)](Documentation-Conventions)
    + [코딩 표준(Coding Conventions)](Coding-Conventions)
@@ -16,7 +16,7 @@
 
 5. Front-end
    
-	+ [IOS (Front-end)](IOS))
+	+ [IOS (Front-end)](IOS)
 
 6. [Machine Learning](Machine-Learning)
 ## 1. Winder Project
